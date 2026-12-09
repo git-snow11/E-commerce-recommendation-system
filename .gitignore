@@ -1,0 +1,15 @@
+# Dataset files
+data/raw/
+data/processed/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Environment variables
+.env
+
+# IDE
+.vscode/
